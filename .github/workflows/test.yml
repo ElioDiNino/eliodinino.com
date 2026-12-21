@@ -35,7 +35,7 @@ jobs:
 
       - name: Run Cypress Tests
         if: github.event_name != 'workflow_dispatch' || github.event.inputs.generate_snapshots == 'false'
-        uses: cypress-io/github-action@0ed14f5d30c4ad6e5e8ffb6f57dbb69150137a3f # v7.4.10
+        uses: cypress-io/github-action@0e7f4b3b230a150d0d6fc4ab044a593e2c497601 # v7.4.11
         with:
           build: pnpm run build
           start: pnpm run serve
@@ -43,7 +43,7 @@ jobs:
       - name: Generate New Cypress Test Snapshots
         id: generate_snapshots
         if: github.event_name == 'workflow_dispatch' && github.event.inputs.generate_snapshots == 'true'
-        uses: cypress-io/github-action@0ed14f5d30c4ad6e5e8ffb6f57dbb69150137a3f # v7.4.10
+        uses: cypress-io/github-action@0e7f4b3b230a150d0d6fc4ab044a593e2c497601 # v7.4.11
         with:
           build: pnpm run build
           start: pnpm run serve
