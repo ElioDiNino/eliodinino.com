@@ -12,7 +12,7 @@ export default defineConfig({
       org: 'elio-org',
       project: 'eliodinino-com',
       sourcemaps: {
-        deleteSourcemapsAfterUpload: true,
+        delete: true,
       },
     }),
   ],
